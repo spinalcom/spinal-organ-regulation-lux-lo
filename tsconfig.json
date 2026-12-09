@@ -1,19 +1,22 @@
 {
   "compilerOptions": {
-    "target": "ES6",
-    "module": "commonjs",
+    "target": "es2022",
+    "module": "node20",
     "outDir": "dist",
     "declaration": true,
     "declarationDir": "./declarations",
     "rootDir": "./src",
     "sourceMap": true,
-    "moduleResolution": "node",
+    "moduleResolution": "nodenext",
     "removeComments": true,
     "skipLibCheck": true,
     "skipDefaultLibCheck": true,
     "resolveJsonModule": true,
     "esModuleInterop": true,
-    "ignoreDeprecations": "6.0"
+    "types": [
+      "node"
+    ],
+    "strict": false
   },
   "include": [
     "src/**/*.ts"

@@ -55,7 +55,7 @@ import {
 } from './endpointHelpers';
 import { MicroZoneInfo } from './regulation';
 
-require('dotenv').config();
+require('dotenv').config({ quiet: true });
 
 
 class SpinalMain {
